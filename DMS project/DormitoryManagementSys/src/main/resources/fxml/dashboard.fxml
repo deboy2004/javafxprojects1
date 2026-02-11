@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.image.*?>
+<BorderPane xmlns="http://javafx.com/javafx"
+            xmlns:fx="http://javafx.com/fxml"
+            fx:controller="com.dms.controllers.DashboardController"
+            prefWidth="1000" prefHeight="600"
+            stylesheets="@/css/dashboard.css">
+
+    <!-- LEFT SIDEBAR -->
+    <left>
+        <VBox spacing="15" styleClass="sidebar">
+             <HBox
+                    spacing="15">
+            <Label text="HU DMS" styleClass="logo"/>
+            <ImageView fitHeight="50.0" fitWidth="50.0" preserveRatio="true"
+                       AnchorPane.topAnchor="0.0"
+                       AnchorPane.rightAnchor="0.0">
+                <image>
+                    <!-- Relative path for the logo -->
+                    <Image url="@../images/logo.jpg"/>
+                </image>
+            </ImageView>
+            </HBox>
+            <Button text="🏠 Home"
+                    onAction="#showHome"/>
+
+            <Button fx:id="studentsBtn"
+                    text="👨‍🎓 Students"
+                    onAction="#showStudents"/>
+
+            <Button fx:id="roomsBtn"
+                    text="🏢 Rooms"
+                    onAction="#showRooms"/>
+
+            <Button fx:id="dormBtn"
+                    text="🛏 Dorm Members"
+                    onAction="#showDormMembers"/>
+
+            <Button text="🚪 Logout"
+                    onAction="#logout"/>
+        </VBox>
+    </left>
+
+    <!-- TOP BAR -->
+    <top>
+        <HBox alignment="CENTER_RIGHT"
+              spacing="15"
+              styleClass="topbar">
+            <Label fx:id="usernameLabel"/>
+            <Label fx:id="roleLabel"/>
+        </HBox>
+    </top>
+
+    <!-- CENTER CONTENT -->
+    <center>
+        <StackPane fx:id="contentArea">
+            <Label text="Welcome to Hawassa University  Dormitory Management System"
+                   styleClass="welcome"/>
+        </StackPane>
+    </center>
+
+</BorderPane>

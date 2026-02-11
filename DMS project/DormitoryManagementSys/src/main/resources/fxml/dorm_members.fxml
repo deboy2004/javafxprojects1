@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<BorderPane xmlns="http://javafx.com/javafx"
+            xmlns:fx="http://javafx.com/fxml"
+            fx:controller="com.dms.controllers.DormMembersController">
+
+    <top>
+        <Label text="Dorm Members"
+               style="-fx-font-size:18px; -fx-padding:10;"/>
+    </top>
+
+    <center>
+        <!-- REMOVED padding="10" from here -->
+        <VBox spacing="10">
+
+            <!-- ADDED padding definition here -->
+            <padding>
+                <Insets top="10" right="10" bottom="10" left="10"/>
+            </padding>
+
+            <HBox spacing="10">
+                <TextField fx:id="roomSearchField" promptText="Enter Room Number"/>
+                <Button text="View Members" onAction="#loadMembers"/>
+            </HBox>
+
+            <Separator/>
+
+            <HBox spacing="10">
+                <ComboBox fx:id="studentBox" promptText="Select Student"/>
+                <ComboBox fx:id="roomBox" promptText="Select Room"/>
+                <Button text="Assign" onAction="#assignStudent"/>
+            </HBox>
+
+            <TableView fx:id="memberTable">
+                <columns>
+                    <TableColumn fx:id="colId" text="Student ID"/>
+                    <TableColumn fx:id="colName" text="Name"/>
+                    <TableColumn fx:id="colGender" text="Gender"/>
+                    <TableColumn fx:id="colDepartment" text="Department"/>
+                </columns>
+            </TableView>
+
+        </VBox>
+    </center>
+</BorderPane>

@@ -1,0 +1,8 @@
+.text-field, .password-field, .combo-box {
+    -fx-background-color: #EAF2F8;
+    -fx-background-radius: 8;
+}
+
+.button:hover {
+    -fx-background-color: #1B3B6F;
+}

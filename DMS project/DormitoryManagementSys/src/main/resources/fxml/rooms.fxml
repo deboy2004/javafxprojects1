@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?> <!-- 1. ADD THIS IMPORT -->
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<BorderPane xmlns="http://javafx.com/javafx"
+            xmlns:fx="http://javafx.com/fxml"
+            fx:controller="com.dms.controllers.RoomsController">
+
+    <top>
+        <Label text="Room Management"
+               style="-fx-font-size:18px; -fx-padding:10;"/>
+    </top>
+
+    <center>
+        <!-- 2. REMOVE padding="10" from the VBox tag attributes -->
+        <VBox spacing="10">
+
+            <!-- 3. ADD the padding definition here -->
+            <padding>
+                <Insets top="10" right="10" bottom="10" left="10"/>
+            </padding>
+
+            <HBox spacing="10">
+                <TextField fx:id="roomField" promptText="Room Number"/>
+                <TextField fx:id="capacityField" promptText="Capacity"/>
+                <TextField fx:id="occupiedField" promptText="Occupied"/>
+            </HBox>
+
+            <HBox spacing="10">
+                <Button text="Add" onAction="#addRoom"/>
+                <Button text="Update" onAction="#updateRoom"/>
+                <Button text="Delete" onAction="#deleteRoom"/>
+                <Button text="Clear" onAction="#clearFields"/>
+            </HBox>
+
+            <TableView fx:id="roomTable">
+                <columns>
+                    <TableColumn fx:id="colRoom" text="Room"/>
+                    <TableColumn fx:id="colCapacity" text="Capacity"/>
+                    <TableColumn fx:id="colOccupied" text="Occupied"/>
+                </columns>
+            </TableView>
+
+        </VBox>
+    </center>
+</BorderPane>

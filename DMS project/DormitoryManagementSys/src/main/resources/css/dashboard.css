@@ -1,0 +1,44 @@
+.root {
+    -fx-font-family: "Segoe UI";
+}
+
+/* Sidebar */
+.sidebar {
+    -fx-background-color: #0A2647;
+    -fx-padding: 20;
+    -fx-pref-width: 220;
+}
+
+.logo {
+    -fx-text-fill: white;
+    -fx-font-size: 24px;
+    -fx-font-weight: bold;
+    -fx-padding: 0 0 20 0;
+}
+
+.sidebar .button {
+    -fx-background-color: transparent;
+    -fx-text-fill: white;
+    -fx-font-size: 14px;
+    -fx-alignment: CENTER_LEFT;
+}
+
+.sidebar .button:hover {
+    -fx-background-color: #144272;
+}
+
+/* Top bar */
+.topbar {
+    -fx-background-color: #F5F7FA;
+    -fx-padding: 10 20;
+}
+
+.topbar Label {
+    -fx-font-size: 13px;
+}
+
+/* Content */
+.welcome {
+    -fx-font-size: 20px;
+    -fx-text-fill: #333;
+}

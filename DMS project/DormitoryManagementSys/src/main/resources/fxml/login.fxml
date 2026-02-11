@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+
+<AnchorPane xmlns="http://javafx.com/javafx"
+            xmlns:fx="http://javafx.com/fxml"
+            fx:controller="com.dms.controllers.LoginController"
+            prefWidth="500" prefHeight="400"
+            stylesheets="@/css/login.css"
+            style="-fx-background-color: linear-gradient(to bottom right, #0A2647, #144272);">
+
+    <VBox alignment="CENTER" spacing="20" layoutX="100" layoutY="60">
+        <Label text=" HU Dormitory Management System"
+               style="-fx-text-fill: white; -fx-font-size: 19px; -fx-font-weight: bold;"/>
+        <Label text="Login" style="-fx-text-fill: #E8EFF5; -fx-font-size: 18px;"/>
+
+        <TextField fx:id="usernameField" promptText="Username"
+                   style="-fx-background-radius: 10; -fx-padding: 10;" prefWidth="300"/>
+
+        <PasswordField fx:id="passwordField" promptText="Password"
+                       style="-fx-background-radius: 10; -fx-padding: 10;" prefWidth="300"/>
+
+        <ComboBox fx:id="roleBox" prefWidth="300"
+                  promptText="Select Role"
+                  style="-fx-background-radius: 10;"/>
+
+        <Button text="Login" onAction="#handleLogin"
+                prefWidth="300"
+                style="-fx-background-color: #205295;
+                       -fx-text-fill: white;
+                       -fx-font-size: 14px;
+                       -fx-background-radius: 10;"/>
+    </VBox>
+
+</AnchorPane>
